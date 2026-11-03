@@ -29,13 +29,12 @@ The company wants to understand:
 
 ## 3. Dataset Information
 
-Dataset: IBM Telco Customer Churn
-
-Publisher: IBM
-
-Format: CSV
+- Dataset: IBM Telco Customer Churn
+- Publisher: IBM
+- Format: CSV
 
 Original Source:
+
 https://github.com/IBM/telco-customer-churn-on-icp4d
 
 The dataset will be inspected and validated before analysis.
@@ -71,14 +70,14 @@ The dataset will be inspected and validated before analysis.
 
 ## 6. Project Structure
 
-- data/       : Raw and cleaned datasets
-- excel/      : Excel analysis
-- sql/        : SQL queries
-- python/     : Python scripts
-- notebooks/  : Analysis notebooks
-- powerbi/    : Power BI dashboard
-- reports/    : Project reports
-- models/     : Machine learning models
+- data/ : Raw and cleaned datasets
+- excel/ : Excel analysis
+- sql/ : SQL queries
+- python/ : Python scripts
+- notebooks/ : Analysis notebooks
+- powerbi/ : Power BI dashboard
+- reports/ : Project reports
+- models/ : Machine learning models
 
 ## 7. Project Status
 
