@@ -32,3 +32,4 @@ desktop.ini
 
 # Temporary Python files
 *.pyc
+data/*.xlsx

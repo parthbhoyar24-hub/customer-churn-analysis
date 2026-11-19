@@ -1,0 +1,11 @@
+SELECT VERSION();
+SHOW DATABASES;
+SELECT @@port;
+
+CREATE DATABASE customer_churn_db;
+SHOW DATABASES;
+
+USE customer_churn_db;
+SELECT DATABASE();
+
+SHOW TABLES;
