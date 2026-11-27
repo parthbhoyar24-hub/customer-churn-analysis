@@ -2,6 +2,14 @@
 
 An end-to-end data analytics and machine learning project that analyzes customer churn behaviour, identifies high-risk customer segments, and predicts the likelihood of customer attrition.
 
+## Live Application
+
+[Launch Customer Churn Prediction App](https://customer-churn-analysis-kyj89.streamlit.app/)
+
+The application is deployed on Streamlit Community Cloud
+and provides real-time customer churn predictions,
+risk classification, and customer retention recommendations.
+
 ## 1. Project Overview
 
 Customer churn is a major challenge for subscription-based businesses, particularly in the telecommunications industry.
@@ -55,6 +63,8 @@ Note: Dataset files are excluded from this GitHub repository. Download the origi
 | Model Deployment Interface | Streamlit |
 | Business Intelligence | Power BI |
 | Version Control | Git and GitHub |
+| Cloud Deployment | Streamlit Community Cloud |
+| Programming Language | Python 3.13 |
 
 ## 5. Project Workflow
 
@@ -71,6 +81,9 @@ Note: Dataset files are excluded from this GitHub repository. Download the origi
 11. Streamlit Prediction Application
 12. Power BI Dashboard Development
 13. Git and GitHub Version Control
+14. End-to-End System Testing
+15. Streamlit Community Cloud Deployment
+16. Live Application Testing and Public Access Verification
 
 ## 6. Key Analytical Findings
 
@@ -201,10 +214,11 @@ Dataset files and intermediate Excel recovery workbooks are excluded from versio
 
 ## 12. Future Improvements
 
-- Deploy the Streamlit application online.
-- Explore further model optimization and calibration.
+- Explore further model optimization and probability calibration.
 - Monitor prediction performance on new customer data.
 - Integrate the prediction system with a live customer database.
+- Automate data processing and model retraining.
+- Implement real-time customer churn monitoring.
 
 ## 13. Disclaimer
 
